@@ -12,24 +12,6 @@ export type AutomationProject = {
 
 export const AUTOMATION_PROJECTS: AutomationProject[] = [
   {
-    title: "Qatarat Nahl",
-    client: "Salla honey & livestock store",
-    date: "Jul 2026",
-    summary:
-      "An Arabic WhatsApp sales agent wired into a live Salla store: it answers product questions, syncs the catalogue, chases abandoned carts and reports every morning.",
-    stack: ["n8n", "WhatsApp Cloud API", "Salla API", "OpenAI", "Google Sheets"],
-    flow: [
-      "WhatsApp message in",
-      "Intent + language routing",
-      "Salla catalogue lookup",
-      "AI reply in Saudi dialect",
-      "Order / cart write-back",
-      "Daily owner report",
-    ],
-    outcome:
-      "Replaces manual replies on the store's busiest channel and recovers carts that used to go cold overnight.",
-  },
-  {
     title: "Salla Automation Templates",
     client: "Small Salla merchants",
     date: "Aug 2026",
