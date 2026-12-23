@@ -5,7 +5,7 @@ import { AUTOMATION_PROJECTS } from "../data/projects";
 export const metadata: Metadata = {
   title: "Automation",
   description:
-    "n8n workflow automation and AI agents built for live Saudi e-commerce stores — WhatsApp sales agents, Salla sync, cart recovery.",
+    "n8n workflow automation for Salla merchants — abandoned cart recovery, review requests, and low-stock alerts.",
 };
 
 /** Node-graph band: this section's visual signature. */
@@ -30,7 +30,7 @@ export default function AutomationPage() {
     <PageShell
       eyebrow="Workflow / Automation"
       title="Automation"
-      intro="Systems that do the repetitive part of a business without being asked. Every one below runs on a real store, not a demo account — the flow is drawn exactly as it fires."
+      intro="Systems that do the repetitive part of a business without being asked. The flow below is drawn as it is built to run."
       accent={<FlowAccent />}
     >
       <div className="space-y-6">
